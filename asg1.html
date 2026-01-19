@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>Assignment1</title>
+        <script src="asg1.js"></script>
+        <script src="lib/cuon-utils.js"></script>
+        <script src="lib/webgl-utils.js"></script>
+        <script src="/lib/cuon-matrix.js"></script>
+        <script src="lib/webgl-debug.js"></script>
+    </head>
+
+    <body onload="main()">
+        <canvas id="webgl" width="400" height="400">
+            Please use a browser that supports Canvas
+        </canvas>
+        <br>
+        <br>
+        <button onclick="handleClearEvent()">Clear Canvas</button>
+        <button onclick="handleUndo()">Undo</button>
+        <button onclick="handleRedo()">Redo</button>
+        <br>
+        <br>
+        <p>Drawing Mode:</p>
+        <button onclick="handleSquares()">Squares</button>
+        <button onclick="handleTriangles()">Triangles</button>
+        <button onclick="handleCircles()">Circles</button>
+        <br>
+        <p>Shape Color: </p>
+
+        <label for="redSlider">Red</label>
+        <input type="range" id="redSlider" min="0" max="255" value="173" oninput="handleRed(this.value)">
+
+        <label for="greenSlider">Green</label>
+        <input type="range" id="greenSlider" min="0" max="255" value="216" oninput="handleGreen(this.value)">
+
+        <label for="blueSlider">Blue</label>
+        <input type="range" id="blueSlider" min="0" max="255" value="230" oninput="handleBlue(this.value)">
+
+        <br>
+
+        <label for="ShapeSizeSlider">Shape Size</label>
+        <input type="range" id="ShapeSizeSlider" min="0" max="255" value="0" oninput="handleShapeSize(this.value)">
+
+        <label for="SegmentCountSlider">(Circles) Segment Count</label>
+        <input type="range" id="SegmentCountSlider" min="0" max="255" value="0" oninput="handleSegmentCount(this.value)">
+
+
+
+
+    </body>
+
+
+</html>
