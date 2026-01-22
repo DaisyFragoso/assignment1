@@ -451,6 +451,20 @@ function drawStrawberry(gl, a_Position, u_FragColor) {
   //47
   tri(-0.125, 0.875, 0.125, 0.875 , 0.125, 0.75, GREEN1);
 
+  //initial 
+  // D
+  tri(-0.25, 0.75, -0.125, 0.625 , -0.25, 0.5, GREEN2);
+  tri(-0.22, 0.68, -0.165, 0.625 , -0.22, 0.57, GREEN1);
+
+  //F
+  tri(0, 0.5, 0, 0.75, 0.0625, 0.75, GREEN2);
+  tri(0, 0.6575, 0, 0.75, 0.1725, 0.75, GREEN2);
+  tri(0, 0.6875, 0, 0.625, 0.130, 0.625, GREEN2);
+
+
+
+
+
   // -SEEDS helper
 function seedAt(sx, sy, scale) {
     const s = scale;
